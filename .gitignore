@@ -1,0 +1,79 @@
+# ============================================================
+# 量化多因子教程项目 .gitignore
+# ============================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ---------- Conda / 虚拟环境 ----------
+.venv/
+venv/
+env/
+ENV/
+.env
+.conda/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# ---------- 数据与缓存 ----------
+data/raw/
+data/cache/
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.csv.gz
+*.tsv.gz
+datas/
+
+# ---------- 日志与临时文件 ----------
+logs/
+*.log
+*.log.*
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# ---------- 编辑器与 IDE ----------
+.idea/
+.vscode/
+*.iml
+.project
+.pydevproject
+.settings/
+
+# ---------- 报告与图表输出 ----------
+reports/
+figures/*.png
+!figures/.gitkeep
+
+# ---------- 凭据与本地配置 ----------
+secrets.yaml
+config.local.*
+*.pem
+*.key
